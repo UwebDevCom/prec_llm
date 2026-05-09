@@ -1,0 +1,14 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   6%|▌         | 17/290 [00:00<00:01, 166.56it/s]Loading weights:  48%|████▊     | 140/290 [00:00<00:00, 781.99it/s]Loading weights:  96%|█████████▌| 279/290 [00:00<00:00, 1052.46it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 933.03it/s] 
+trainable params: 2,162,688 || all params: 496,195,456 || trainable%: 0.4359
+loaded 20 training examples
+Adding EOS to train dataset:   0%|          | 0/20 [00:00<?, ? examples/s]Adding EOS to train dataset: 100%|██████████| 20/20 [00:00<00:00, 559.55 examples/s]
+Tokenizing train dataset:   0%|          | 0/20 [00:00<?, ? examples/s]Tokenizing train dataset: 100%|██████████| 20/20 [00:00<00:00, 400.29 examples/s]
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:01<00:14,  1.82s/it] 22%|██▏       | 2/9 [00:02<00:08,  1.25s/it] 33%|███▎      | 3/9 [00:03<00:05,  1.15it/s] 44%|████▍     | 4/9 [00:04<00:05,  1.18s/it] 56%|█████▌    | 5/9 [00:05<00:04,  1.07s/it]                                             {'loss': '4.353', 'grad_norm': '3.943', 'learning_rate': '0.0001111', 'entropy': '3.26', 'num_tokens': '2296', 'mean_token_accuracy': '0.3398', 'epoch': '1.8'}
+ 56%|█████▌    | 5/9 [00:05<00:04,  1.07s/it] 67%|██████▋   | 6/9 [00:06<00:02,  1.16it/s] 78%|███████▊  | 7/9 [00:07<00:02,  1.09s/it] 89%|████████▉ | 8/9 [00:08<00:01,  1.03s/it]100%|██████████| 9/9 [00:08<00:00,  1.18it/s]                                             {'train_runtime': '9.626', 'train_samples_per_second': '6.233', 'train_steps_per_second': '0.935', 'train_loss': '4.015', 'entropy': '3.361', 'num_tokens': '3819', 'mean_token_accuracy': '0.3965', 'epoch': '3'}
+100%|██████████| 9/9 [00:09<00:00,  1.18it/s]100%|██████████| 9/9 [00:09<00:00,  1.07s/it]
+
+adapter saved to ./qwen_lora_final
+-> run `python inference.py` to test it
